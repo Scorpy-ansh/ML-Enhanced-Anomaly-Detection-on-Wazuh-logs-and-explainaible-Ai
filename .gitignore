@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.venv
+venv/
+ENV/
+
+# Data and Models (ML Projects)
+data/*.csv
+models/*.joblib
+models/*.pkl
+results/*.csv
+results/*.txt
+!results/supervised_feature_list.txt
+
+# Temporary/Swap files
+~$*
+*.crswap
+*.mhtml
+*.mp4
+*.pptx
+*.pdf
+
+# OS files
+.DS_Store
+Thumbs.db

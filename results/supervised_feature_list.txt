@@ -1,0 +1,13 @@
+successful_logins
+process_starts
+unique_users
+hour_sin
+hour_cos
+day_of_week
+login_fail_ratio
+ip_user_ratio
+user_ip_ratio
+process_user_ratio
+network_user_ratio
+failed_logins_1h
+network_conn_1h
